@@ -1,42 +1,44 @@
-# Hi, I'm Naqiuddin 👋
+# Hi, I'm Naqiuddin Kamal 👋
 
-**Performance marketing · Analytics · Practical AI automation**
+I'm a performance marketer in Malaysia. I work with Meta Ads, Google Search, Power BI and Google Sheets. I also build apps for the people who handle enquiries, plan content and review campaign results.
 
-I work on paid campaigns, reporting and marketing operations, and build websites and workflows that make everyday work easier to manage.
+[Website](https://naqiuddinkamal.my/) · [Career portfolio](https://portfolio.naqiuddinkamal.my/) · [LinkedIn](https://www.linkedin.com/in/naqiuddinkamal/) · [Email](mailto:naqiuddinkamal.work@gmail.com)
 
-My starting point is the business problem: what needs to happen, what we can measure, and what still needs human judgment.
+## Apps I've built
 
-[Website & selected work](https://naqiuddinkamal.my/) · [Career portfolio](https://portfolio.naqiuddinkamal.my/) · [LinkedIn](https://www.linkedin.com/in/naqiuddinkamal/) · [Email](mailto:naqiuddinkamal.work@gmail.com)
+**[Borang](https://github.com/NaqiuddinKamal/borang) · WhatsApp forms for small businesses**
 
-## What I work on
+A bakery needs a flavour, a pickup date and a name before it can confirm an order. With Borang, the customer fills in those details on the bakery's website, checks the prepared message and taps **Send** in WhatsApp. The bakery can change the questions without replacing the form on its site.
 
-- **Performance marketing:** Meta Ads and Google Search campaign operations, creative testing and conversion diagnosis.
-- **Analytics:** Power BI reporting, Google Sheets, and checking advertising results against payment records.
-- **AI & automation:** Workflows for campaign oversight, content planning and repetitive operational tasks.
-- **Websites:** Practical sites, local SEO and clearer paths to enquiries.
+[See the form editor and mobile ordering flow →](https://github.com/NaqiuddinKamal/borang#readme)
 
-## Selected work
+### Public tools
 
-| Project | Focus |
+| App | What you can do |
 | --- | --- |
-| [Personal website](https://naqiuddinkamal.my/) | Case studies across campaigns, reporting, tracking and automation. |
-| [Celik AI](https://celik-ai.my/) | Practical AI guides and experiments for Malaysian work, published in Bahasa Malaysia. |
-| [Setia Alam Dental](https://setiaalamdental.my/) | Website and local SEO work for a dental clinic. |
-| Threads Studio | Content discovery, planning and review with AI-assisted drafts. |
+| [QR Link](https://qr.naqiuddinkamal.my/) | Turn a URL into a QR code in your browser and download it as a PNG. |
+| [Celik Save](https://download.celik-ai.my/) | Paste a public Threads link, preview the video and save it as an MP4. |
 
-Some project implementations are private. The public sites and notebooks here show selected work and learning.
+### Private workspaces
 
-## Learning in public
+| App | What it helps me do |
+| --- | --- |
+| **Threads Studio** | Find conversations by topic, organise references by account and review AI-assisted drafts before publishing. |
+| **Threads CS** | Sort comments on Threads ads by potential brand risk, neutral feedback or strong support, then open the original post for context. |
+| **NDV Creative Library** | Browse ad designs, motion and video references, and copywriting prompts when preparing a creative brief. |
 
-- [Kaggle projects](https://github.com/NaqiuddinKamal/Kaggle-Projects): crop recommendation and house-rent prediction notebooks, with reproduction instructions.
-- [DataCamp projects](https://github.com/NaqiuddinKamal/Datacamp-Projects): Python data-analysis practice, including an investigation of Netflix movies.
+I use AI to help write code. I define the workflow, test the parts that can go wrong and decide what ships. For Borang, that meant checking what happens when a customer edits an answer or opens a form after the business has closed it.
 
-## How I build
+## Websites and marketing
 
-I use AI to assist with code and implementation. I define the requirements, review the output, test the workflow and make the final business decisions. I describe my contribution and the limits of the evidence in my project write-ups.
+- [Celik AI](https://celik-ai.my/) publishes practical AI guides in Bahasa Malaysia for small business owners.
+- [AjarAnak](https://ajar-anak.my/) shares parenting and learning resources for Malaysian families.
+- [Setia Alam Dental](https://setiaalamdental.my/) is a clinic website I worked on alongside local SEO.
+- [My portfolio](https://portfolio.naqiuddinkamal.my/) covers campaign testing, conversion tracking and reporting, including how I check ad platform results against payment records.
 
-## Let's connect
+## Data projects
 
-Open to conversations about performance marketing, marketing operations, analytics and focused freelance projects.
+- [Kaggle](https://github.com/NaqiuddinKamal/Kaggle-Projects) · Python notebooks for crop recommendation and house rent prediction, with datasets and reproduction steps.
+- [DataCamp](https://github.com/NaqiuddinKamal/Datacamp-Projects) · Python data analysis, including an investigation of Netflix movies.
 
-[Explore my work](https://naqiuddinkamal.my/) or [get in touch](mailto:naqiuddinkamal.work@gmail.com).
+For performance marketing, analytics or freelance projects, [get in touch](mailto:naqiuddinkamal.work@gmail.com).
